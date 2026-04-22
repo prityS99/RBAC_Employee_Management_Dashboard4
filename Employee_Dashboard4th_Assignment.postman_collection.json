@@ -1,0 +1,364 @@
+{
+  "info": {
+    "_postman_id": "cf34727f-4d17-449a-b9cc-e85522ef9661",
+    "name": "Employee_Dashboard4th_Assignment",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "51335467",
+    "_collection_link": "https://go.postman.co/collection/51335467-cf34727f-4d17-449a-b9cc-e85522ef9661?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "verify-mail",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"name\": \"prity\",\r\n    \"email\": \"prity@mail.com\",\r\n    \"phone\": \"123456789\"\r\n}"
+        },
+        "url": {
+          "raw": "http://localhost:3004/api/verify/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OWU1ZGY0MDUwZTQwYjdmM2I3OThiM2UiLCJpYXQiOjE3NzY2NzI1NzYsImV4cCI6MTc3Njc1ODk3Nn0.ANrWl_vuw3d6SvsVI79HCvns4JWNEl-3phcZF-dXa90",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3004",
+          "path": [
+            "api",
+            "verify",
+            "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OWU1ZGY0MDUwZTQwYjdmM2I3OThiM2UiLCJpYXQiOjE3NzY2NzI1NzYsImV4cCI6MTc3Njc1ODk3Nn0.ANrWl_vuw3d6SvsVI79HCvns4JWNEl-3phcZF-dXa90"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "register",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"Akash Mitra\",\r\n  \"email\": \"test16@yopmail.com\",\r\n  \"password\": \"Akash#123\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3004/api/register",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3004",
+          "path": [
+            "api",
+            "register"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "login",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n\"email\": \"superadmin14@yopmail.com\",\r\n\"password\": \"Prity#123\"    \r\n\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3004/api/login",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3004",
+          "path": [
+            "api",
+            "login"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "admin - dashboard",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OWU1ZGQ3MjUwZTQwYjdmM2I3OThiMzkiLCJyb2xlIjoibWFuYWdlciIsImlhdCI6MTc3NjY3MjIwOCwiZXhwIjoxNzc2NjczMTA4fQ._Nxm_1xg81B4KngrZRpKkQd5N_PzRcZvXikm-dJEH88",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OWU1ZDFlYzNmYjE0MGRlNzlmNmExODAiLCJyb2xlIjoic3VwZXJfYWRtaW4iLCJpYXQiOjE3NzY2NzA4NjgsImV4cCI6MTc3NjY3MTc2OH0.fEVeLP9EyBzC8RKxyoIu0r0PMXk7tnteniBzlVHkMsw",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"Prity Sarkar\",\r\n  \"email\": \"superadmin14@yopmail.com\",\r\n  \"password\": \"Prity#123\",\r\n  \"role\": \"super_admin\"\r\n}"
+        },
+        "url": {
+          "raw": "http://localhost:3004/api/dashboard",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3004",
+          "path": [
+            "api",
+            "dashboard"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Employee-Dashboard",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OWU1ZGY0MDUwZTQwYjdmM2I3OThiM2UiLCJyb2xlIjoiZW1wbG95ZWUiLCJpYXQiOjE3NzY2NzI2MjksImV4cCI6MTc3NjY3MzUyOX0.PFzHhu9sTy61F0oS3EkxbgO2aiELZ0nvXHB9BN8rYXM",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OWU1ZGUyMDUwZTQwYjdmM2I3OThiM2IiLCJyb2xlIjoiZW1wbG95ZWUiLCJpYXQiOjE3NzY2NzI0MjAsImV4cCI6MTc3NjY3MzMyMH0.Z05lpivZsD22yz5CwImwtpqQwBil6Xqz1Us-mKKslSI",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:3004/api/employee/dashboard",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3004",
+          "path": [
+            "api",
+            "employee",
+            "dashboard"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "createtask",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OWU1ZDFlYzNmYjE0MGRlNzlmNmExODAiLCJyb2xlIjoic3VwZXJfYWRtaW4iLCJpYXQiOjE3NzY2ODM2MTgsImV4cCI6MTc3NjY4NDUxOH0.qkcxFoKdmau7y2r8OKB6cfUt0o8n1_kV2pvl6kfNn8A",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OWU1ZDFlYzNmYjE0MGRlNzlmNmExODAiLCJyb2xlIjoic3VwZXJfYWRtaW4iLCJpYXQiOjE3NzY2NzMwNzEsImV4cCI6MTc3NjY3Mzk3MX0.KewmAe9Gl6OoqGf9pU82nZnbb5nnUkmBkzhUQl7OpFo",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"title\": \"Complete backend pipeline\",\r\n  \"description\": \"Build backend API pipeline with Lookup\",\r\n  \"priority\": \"High\",\r\n  \"status\": \"Completed\",\r\n  \"dueDate\": \"2026-04-23\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3004/app/createtask",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3004",
+          "path": [
+            "app",
+            "createtask"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "task - assign",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OWU1ZDFlYzNmYjE0MGRlNzlmNmExODAiLCJyb2xlIjoic3VwZXJfYWRtaW4iLCJpYXQiOjE3NzY2ODM2MTgsImV4cCI6MTc3NjY4NDUxOH0.qkcxFoKdmau7y2r8OKB6cfUt0o8n1_kV2pvl6kfNn8A",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OWU1ZDFlYzNmYjE0MGRlNzlmNmExODAiLCJyb2xlIjoic3VwZXJfYWRtaW4iLCJpYXQiOjE3NzY2NzMwNzEsImV4cCI6MTc3NjY3Mzk3MX0.KewmAe9Gl6OoqGf9pU82nZnbb5nnUkmBkzhUQl7OpFo",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"assignedTo\": \"69e5de2050e40b7f3b798b3b\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3004/app/tasks/69e60c683f10ed5be9542965/assign",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3004",
+          "path": [
+            "app",
+            "tasks",
+            "69e60c683f10ed5be9542965",
+            "assign"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "all - task",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OWU1ZGUyMDUwZTQwYjdmM2I3OThiM2IiLCJyb2xlIjoiZW1wbG95ZWUiLCJpYXQiOjE3NzY2ODQ0OTEsImV4cCI6MTc3NjY4NTM5MX0.TzssOHmoG3k97A4a1AgOp9kB4BN4M2kPxKLVZocMKpc",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OWU1ZDFlYzNmYjE0MGRlNzlmNmExODAiLCJyb2xlIjoic3VwZXJfYWRtaW4iLCJpYXQiOjE3NzY2NzMwNzEsImV4cCI6MTc3NjY3Mzk3MX0.KewmAe9Gl6OoqGf9pU82nZnbb5nnUkmBkzhUQl7OpFo",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"title\": \"Complete frontend UI\",\r\n  \"description\": \"Build dashboard using React\",\r\n  \"priority\": \"High\",\r\n  \"status\": \"Pending\",\r\n  \"assignedTo\": \"69e5de2050e40b7f3b798b3b\",\r\n  \"dueDate\": \"2026-04-25\"\r\n}"
+        },
+        "url": {
+          "raw": "http://localhost:3004/app/alltask",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3004",
+          "path": [
+            "app",
+            "alltask"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "all-employees",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OWU1ZGUyMDUwZTQwYjdmM2I3OThiM2IiLCJyb2xlIjoiZW1wbG95ZWUiLCJpYXQiOjE3NzY2ODQ0OTEsImV4cCI6MTc3NjY4NTM5MX0.TzssOHmoG3k97A4a1AgOp9kB4BN4M2kPxKLVZocMKpc",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OWU1ZDFlYzNmYjE0MGRlNzlmNmExODAiLCJyb2xlIjoic3VwZXJfYWRtaW4iLCJpYXQiOjE3NzY2NzMwNzEsImV4cCI6MTc3NjY3Mzk3MX0.KewmAe9Gl6OoqGf9pU82nZnbb5nnUkmBkzhUQl7OpFo",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"title\": \"Complete frontend UI\",\r\n  \"description\": \"Build dashboard using React\",\r\n  \"priority\": \"High\",\r\n  \"status\": \"Pending\",\r\n  \"assignedTo\": \"69e5de2050e40b7f3b798b3b\",\r\n  \"dueDate\": \"2026-04-25\"\r\n}"
+        },
+        "url": {
+          "raw": "http://localhost:3004/api/employees",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3004",
+          "path": [
+            "api",
+            "employees"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

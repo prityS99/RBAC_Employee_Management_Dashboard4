@@ -1,0 +1,43 @@
+{
+  "roles": {
+    "super_admin": {
+      "permissions": [
+        "view_all_users",
+        "create_user",
+        "delete_user",
+        "update_user_role",
+        "activate_deactivate_user",
+        "view_all_tasks",
+        "create_task",
+        "assign_task",
+        "update_any_task",
+        "delete_any_task"
+      ]
+    },
+    "admin": {
+      "permissions": [
+        "view_managers_employees",
+        "create_task",
+        "view_all_tasks",
+        "update_any_task",
+        "delete_any_task"
+      ]
+    },
+    "manager": {
+      "permissions": [
+        "view_assigned_employees",
+        "create_task",
+        "assign_task",
+        "view_own_created_tasks",
+        "update_own_created_tasks",
+        "delete_own_created_tasks"
+      ]
+    },
+    "employee": {
+      "permissions": [
+        "view_my_tasks",
+        "update_task_status"
+      ]
+    }
+  }
+}
